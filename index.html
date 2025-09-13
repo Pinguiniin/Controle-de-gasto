@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Minha Aplicação Refatorada</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <h1>Gerenciamento de Itens</h1>
+
+  <form id="item-form">
+    <input type="text" id="item-nome" placeholder="Nome do item" required />
+    <!-- inputmode permite teclado numérico em mobile; usando text para aceitar vírgula -->
+    <input type="text" id="item-valor" inputmode="decimal" placeholder="Valor (ex: 10,50)" required />
+    <button type="submit">Adicionar</button>
+  </form>
+
+  <ul id="lista-itens"></ul>
+
+  <p>Total: <span id="total">R$ 0,00</span></p>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
